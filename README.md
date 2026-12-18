@@ -1,4 +1,10 @@
-# Campus Network Design & Validation — Cisco Packet Tracer
+<a href="Daniel-Pena-Cisco-Campus-Network-Evidence.pdf"><img src="assets/banner.svg" width="100%" alt="Campus network design and validation in Cisco Packet Tracer: four buildings, nine VLANs, about 520 wired connections."></a>
+
+<p align="center">
+  <a href="Daniel-Pena-Cisco-Campus-Network-Evidence.pdf"><img src="assets/btn-pdf.svg" height="36" alt="Open the PDF brief"></a>
+  <a href="docs/VLAN_AND_ADDRESSING_PLAN.md"><img src="assets/btn-plan.svg" height="36" alt="VLAN plan"></a>
+  <a href="https://daniph04.github.io"><img src="assets/btn-dani.svg" height="36" alt="Ask DANI about it"></a>
+</p>
 
 An evidence-backed case study from an individual Computer Networking course project completed in December 2025. I designed and tested a simulated network for a hypothetical four-building university campus, moving from capacity estimates and IPv4 addressing to VLAN configuration, DHCP, inter-VLAN routing, and command-level validation.
 
