@@ -8,17 +8,7 @@
 
 # Campus network in Cisco Packet Tracer
 
-**A class project: I designed the network for a made-up campus with four buildings and tested it in a simulator.**
-
-**The problem.** A campus has offices, classrooms, a library and student areas. Everyone needs to connect, and putting everybody on one big network gets messy.
-
-**What I did.** I counted how many connections each building needed, about 520 in total. I split them into nine separate networks, one for each group, like offices, students and guests. Then I built it in Cisco Packet Tracer, a program for practicing with networks.
-
-**What came out.** The devices got their addresses automatically, and the connection tests between the networks that I saved all worked. It's a simulation, not a real campus, and I didn't build the firewall or the backup links: they are only recommendations.
-
-**What I learned.** Planning comes first. Once I knew who needed to connect and where, setting it up was much easier.
-
-I did it on my own in December 2025.
+A class project from December 2025: the network for a made-up campus with four buildings, about 520 connections and nine separate networks. I built and tested it in Cisco Packet Tracer, a simulator. The firewall and the backup links are only recommendations.
 
 ![Packet Tracer topology for the four-building campus](assets/campus-topology.png)
 
